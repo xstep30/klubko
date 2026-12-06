@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klubko – kruhové tréninky Pavlov</title>
+  <meta name="description" content="Klubko – kruhové tréninky pro sportovce v Pavlově. Síla, kondice a výdrž v partě lidí, kteří makají.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HLAVIČKA / MENU ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#uvod" class="logo">KLUB<span>KO</span></a>
+      <button class="menu-toggle" aria-label="Otevřít menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <a href="#uvod">Úvod</a>
+        <a href="#o-nas">O nás</a>
+        <a href="#program">Program</a>
+        <a href="#cenik">Ceník</a>
+        <a href="#kontakt" class="btn btn--small">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== ÚVOD ===== -->
+    <section id="uvod" class="hero">
+      <div class="container hero__inner">
+        <p class="hero__tag">Kruhové tréninky · Pavlov</p>
+        <h1>Síla. Kondice.<br><span>Žádné výmluvy.</span></h1>
+        <p class="hero__text">
+          Intenzivní kruhové tréninky pro sportovce, kteří chtějí posunout svůj výkon.
+          Stanoviště, čas, opakování – a parta, která tě nenechá polevit.
+        </p>
+        <div class="hero__buttons">
+          <a href="#program" class="btn">Rozvrh tréninků</a>
+          <a href="#cenik" class="btn btn--outline">Ceník</a>
+        </div>
+      </div>
+      <div class="hero__stats container">
+        <div><strong>45</strong><span>minut tréninku</span></div>
+        <div><strong>10</strong><span>stanovišť</span></div>
+        <div><strong>100 %</strong><span>nasazení</span></div>
+      </div>
+    </section>
+
+    <!-- ===== O NÁS ===== -->
+    <section id="o-nas" class="section">
+      <div class="container">
+        <h2 class="section__title">O nás</h2>
+        <p class="section__lead">
+          Klubko je místo pro všechny, kdo berou trénink vážně. Kruhový trénink kombinuje
+          sílu, rychlost a vytrvalost v jednom – efektivně a bez zbytečného čekání.
+        </p>
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon">⚡</div>
+            <h3>Maximální efektivita</h3>
+            <p>Za 45 minut procvičíš celé tělo. Krátké intervaly, minimální pauzy, maximální výsledek.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🏋️</div>
+            <h3>Zkušení trenéři</h3>
+            <p>Každý trénink vede trenér, který hlídá techniku a přizpůsobí zátěž tvé úrovni.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🤝</div>
+            <h3>Silná parta</h3>
+            <p>Trénujeme ve skupině. Navzájem se hecujeme a táhneme k lepším výkonům.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROGRAM ===== -->
+    <section id="program" class="section section--dark">
+      <div class="container">
+        <h2 class="section__title">Program a rozvrh</h2>
+        <p class="section__lead">Vyber si trénink, který ti sedí. Ranní i večerní termíny, každý den jiný důraz.</p>
+
+        <div class="schedule">
+          <div class="schedule__row schedule__row--head">
+            <span>Den</span><span>Čas</span><span>Trénink</span>
+          </div>
+          <div class="schedule__row">
+            <span>Pondělí</span><span>18:00</span><span>Kruhový trénink – celé tělo</span>
+          </div>
+          <div class="schedule__row">
+            <span>Úterý</span><span>6:30</span><span>Ranní kondice</span>
+          </div>
+          <div class="schedule__row">
+            <span>Středa</span><span>18:00</span><span>Síla &amp; výbušnost</span>
+          </div>
+          <div class="schedule__row">
+            <span>Čtvrtek</span><span>6:30</span><span>Ranní kondice</span>
+          </div>
+          <div class="schedule__row">
+            <span>Pátek</span><span>17:00</span><span>Kruhový trénink – celé tělo</span>
+          </div>
+          <div class="schedule__row">
+            <span>Sobota</span><span>9:00</span><span>Víkendová výzva</span>
+          </div>
+        </div>
+
+        <h3 class="subtitle">Nejbližší akce</h3>
+        <div class="cards">
+          <article class="card card--event">
+            <p class="card__date">Termín brzy upřesníme</p>
+            <h3>Otevřený trénink zdarma</h3>
+            <p>Přijď si kruhový trénink vyzkoušet. Vezmi kamaráda!</p>
+          </article>
+          <article class="card card--event">
+            <p class="card__date">Termín brzy upřesníme</p>
+            <h3>Klubko Challenge</h3>
+            <p>Soutěžní okruh na čas. Kdo dá nejvíc kol?</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CENÍK ===== -->
+    <section id="cenik" class="section">
+      <div class="container">
+        <h2 class="section__title">Ceník</h2>
+        <p class="section__lead">Žádné skryté poplatky. Vyber si variantu, která ti vyhovuje.</p>
+        <div class="pricing">
+          <div class="price">
+            <h3>Jednorázový vstup</h3>
+            <p class="price__amount">150 <span>Kč</span></p>
+            <ul>
+              <li>1 trénink</li>
+              <li>Vhodné na vyzkoušení</li>
+            </ul>
+            <a href="#kontakt" class="btn btn--outline">Mám zájem</a>
+          </div>
+          <div class="price price--featured">
+            <p class="price__badge">Nejoblíbenější</p>
+            <h3>Permanentka 10 vstupů</h3>
+            <p class="price__amount">1 200 <span>Kč</span></p>
+            <ul>
+              <li>10 tréninků</li>
+              <li>Platnost 3 měsíce</li>
+              <li>Ušetříš 300 Kč</li>
+            </ul>
+            <a href="#kontakt" class="btn">Mám zájem</a>
+          </div>
+          <div class="price">
+            <h3>Měsíční neomezená</h3>
+            <p class="price__amount">1 500 <span>Kč</span></p>
+            <ul>
+              <li>Neomezeně tréninků</li>
+              <li>Platnost 30 dní</li>
+            </ul>
+            <a href="#kontakt" class="btn btn--outline">Mám zájem</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KONTAKT ===== -->
+    <section id="kontakt" class="section section--dark">
+      <div class="container contact">
+        <div class="contact__info">
+          <h2 class="section__title">Kontakt</h2>
+          <p class="section__lead">Přijď na trénink nebo se nám ozvi.</p>
+          <ul class="contact__list">
+            <li><strong>Adresa:</strong> Pavlov 75</li>
+            <li><strong>Telefon:</strong> <a href="tel:+420000000000">+420 000 000 000</a></li>
+            <li><strong>E-mail:</strong> <a href="mailto:info@klubko.cz">info@klubko.cz</a></li>
+          </ul>
+        </div>
+        <div class="contact__map">
+          <iframe
+            src="https://maps.google.com/maps?q=Pavlov%2075&z=15&output=embed"
+            title="Mapa – Pavlov 75"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Klubko – kruhové tréninky · Pavlov 75</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobilní menu
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('nav--open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    nav.querySelectorAll('a').forEach(a =>
+      a.addEventListener('click', () => {
+        nav.classList.remove('nav--open');
+        toggle.setAttribute('aria-expanded', false);
+      })
+    );
+  </script>
+</body>
+</html>
